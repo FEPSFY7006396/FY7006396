@@ -164,7 +164,8 @@ h3 {
 </p>
 <hr>
 
-<h3 id="Introduction">Introduction</h3>
+<div id="Article_InText">
+<h2 id="Introduction">Introduction</h2>
 <p class="ex1">
 On 29th October 2018, Lion Air Flight 610 crashed into the Java Sea shortly after take-off from Jakarta, Indonesia, killing all 189 people onboard (<a href="#KNKT">KNKT, 2019</a>). The aircraft involved was a Boeing 737 MAX 8, operating since August 2018 (<a href="#KNKT">KNKT, 2019</a>). Again, on 10th March 2019, Ethiopian Airlines Flight 302 crashed into the ground after take-off, killing 149 passengers and 8 crew members (<a href="#EAIB">EAIB, 2022</a>); the same model was involved. these two crashes exposed wider concerns surrounding the development of the MAX program, the influence of commercial competition on aircraft development, and the regulatory processes responsible for ensuring aircraft safety. This article examines the engineering and development of the MAX and how all these factors contributed to these tragic events and how the industry needs to evolve.
 </p>
@@ -201,7 +202,7 @@ The Boeing 737 MAX crisis highlights how commercial competition can compromise e
 <p class="ex1">
 The engineering behind the Boeing 737 MAX, the commercial market pressure and neglect in regulatory oversight proved to be factors in the two tragic accidents. The 737 MAX crisis highlights the need for stricter regulation and serves as a reminder that commercial objectives do not overtake ethics and safety in priority. 
 </p>    
-
+</div>
 <h3 id="References">References</h3>
 
 <p class="ex1" id="Boeing">
@@ -324,6 +325,35 @@ UK Civil Aviation Authority (n.d) Differences training in SEP class rating. Avai
     window.onload = getLastUpdatedTime;
 </script>
 
+<!-- Placeholder for total word count -->
+<p id="totalWordCount"></p>
+<hr>
+
+<script>
+  // Function to calculate word count
+  function displayWordCount(sectionId) {
+    const text = document.getElementById(sectionId).textContent;
+    const wordArray = text.trim().split(/\s+/);
+    const wordCount = wordArray.length;
+    return wordCount;
+  }
+
+  // Calculate and display total word count
+  function displayTotalWordCount() {
+    const ArticleCount = displayWordCount("Article_InText");
+
+    document.getElementById("totalWordCount").innerText =
+      `Total word count: ${ArticleCount}`;
+  }
+
+  // Run the function when the page loads
+  document.addEventListener("DOMContentLoaded", displayTotalWordCount);
+</script>
+<h2>When Profits Overtook Safety: The Boeing 737 MAX Tragedy</h2>
+
+<video src="Presentation Boeing 737 MAX.mp4" width="800" height="450" controls>
+</video>
+</html>
 </body>
 <h2>When Profits Overtook Safety: The Boeing 737 MAX Tragedy</h2>
 
